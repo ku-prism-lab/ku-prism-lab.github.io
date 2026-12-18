@@ -22,6 +22,28 @@ window.collaborators = {
 window.publicationsData = [
   {
     year: 2027,
+    short: "ICLR",
+    title: "FlashRender: Few-Step Generative Rendering via Camera-Controlled Video MeanFlow",
+    authors: "Byeongjun Park, Byung-Hoon Kim+, Hyungjin Chung+",
+    venue: "International Conference on Learning Representations, 2027.",
+    image: "assets/images/publications/flashrender.webp",
+    links: [
+      ["Paper", "https://arxiv.org/abs/2609.03563"],
+      ["Project", "https://byeongjun-park.github.io/FlashRender/"],
+    ],
+  },
+  {
+    year: 2027,
+    short: "ICLR",
+    title: "VIGOR: Enhancing Reliability and Reasoning in Medical Report Generation through Reinforcement Learning",
+    authors: "Sang-Jun Park, Jaegul Choo, Hyungjin Chung+, Byung-Hoon Kim+",
+    venue: "International Conference on Learning Representations, 2027.",
+    collab: ["kaist"],
+    image: "assets/images/publications/vigor.webp",
+    links: [["Paper", "https://openreview.net/forum?id=FB0LQKXNBI"]],
+  },
+  {
+    year: 2027,
     short: "WACV",
     title: "Align Your Query: Representation Alignment for Multimodality Medical Object Detection",
     authors: "Ara Seo*, Bryan Sangwoo Kim*, Hyungjin Chung, Jong Chul Ye",
